@@ -1,47 +1,13 @@
-👋 Hello! I'm a Frontend Engineer with 5 years of experience specialising in building dynamic, responsive, and user-centric web applications. My journey in tech has been fueled by a passion for creating intuitive digital experiences and a constant desire to stay ahead of the curve in web development.
+# Dmitrii Suchkov
 
-🔧 Skills & Expertise:
+Senior AI engineer · AI agents · MCP · Buenos Aires, Argentina
 
-- Advanced JavaScript (ES6+) and TypeScript proficiency, crafting scalable and maintainable code.
+7+ years on production products. These days I build AI agent features and the tooling around them.
 
-- Expertise in React.js and Redux, building high-performance, state-managed web applications.
+- Now: Sumsub (identity verification). I built the generative UI for our in-house AI assistant, used by 100+ business clients: the chat renders controls from the model's answer, so users turn features on right in the chat, and 90% fewer of these questions reach support. I also work on the assistant's analytics, write agent skills, and improved how our agents work with internal MCP servers.
+- Building: [mcp-tollgate](https://github.com/Koobi33/mcp-tollgate), an open source MCP gateway. It dedupes side-effect tool calls, stops loops, asks a human before risky calls, pins tool schemas in a lockfile, and replays recorded calls as regression tests or promptfoo evals. Every call gets an OpenTelemetry trace.
+- Open source: issues and fixes in LangChain JS, Vercel AI SDK, goose, Inspect AI, Reown AppKit and Ledger Wallet, mostly around MCP and tool calling.
+- Before: Prisma Labs (Lensa Magic Avatars, in-browser ML with TensorFlow.js).
+- Education: 42 Paris.
 
-- Experienced in developing mobile applications using React Native.
-
-- Skilled in Solid.js and Svelte for efficient, reactive UIs.
-
-- Knowledgeable in Node.js and Express.js, enabling full-stack capabilities.
-
-- Proficient in HTML5, CSS3, SCSS, along with Bootstrap, Tailwind, Styled Components, and CSS Modules for responsive and visually appealing designs.
-
-- Adept in using Webpack, Babel, npm, Vite, Rollup, Parcel for efficient development workflows.
-
-- Experienced in unit testing with Jest and Jasmine to ensure code reliability and functionality.
-
-- Proficient in Git and GitHub, emphasizing collaborative and organized development practices.
-
-- Strong advocate for Agile principles, fostering teamwork, flexibility, and continuous improvement.
-
-🔗 Let's Connect!
-I'm always keen to connect with fellow tech enthusiasts, potential collaborators, or anyone interested in discussing the latest in web development. Feel free to reach out!
-
-- Email 📩: koobi33@gmail.com
-- Telegram 📲: [@koobi33](https://t.me/Koobi33)
-- LinkedIn: [@suchkov-dv](https://www.linkedin.com/in/suchkov-dv/)
-
-❤️ I Love You All ❤️
-
-<!--
-**Koobi33/koobi33** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/suchkov-dv/) · Telegram [@koobi33](https://t.me/Koobi33) · koobi33@gmail.com
